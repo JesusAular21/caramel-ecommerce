@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cara's Shop</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caramel&family=League+Spartan:wght@100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+<div class="modal closed" data-modal aria-hidden="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+  <div class="modal-overlay" data-modal-close></div>
+  
+  <div class="modal-container">
+    <div class="modal-content" role="dialog">
+      <button class="modal-close-btn" data-modal-close aria-label="Close subscription window">
+        <i class="bx bx-x" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-image-container">
+        <div class="newsletter-img">
+          <img src="img/modal.jpg" alt="Person checking offers at Caramel Shop" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="modal-form-container">
+        <div class="newsletter-modal">
+          <form action="#" method="post">
+            <div class="newsletter-header">
+              <h2 class="newsletter-title" id="modal-title">
+                Subscribe Newsletter
+              </h2>
+              <p class="newsletter-desc" id="modal-desc">
+                Subscribe to <b>Caramel</b> to get the latest products and discount
+                updates.
+              </p>
+            </div>
+            <input type="email" name="email" class="email-field" placeholder="Your email address" required
+              aria-label="Email address for newsletter" />
+            <button type="submit" class="btn-newsletter">Subscribe</button>
+            
+            <div class="newsletter-footer">
+              <label class="privacy-checkbox">
+                <input type="checkbox" required aria-label="Accept privacy policy">
+                <span>I accept the <a href="" class="privacy-link">Privacy Policy</a></span>
+              </label>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="header" id="main-header">
+  <a href="home.html" class="logo" aria-label="Caramel - Go to homepage">Caramel<span>.</span></a>
+
+  <!-- Navbar container -->
+  <nav class="navbar-container" aria-label="Main navigation">
+    <ul class="navbar" id="navbar">
+      <li>
+        <a class="nav-link active" href="home.html" aria-current="page">Home</a>
+      </li>
+      <li><a class="nav-link" href="">Shop</a></li>
+      <li><a class="nav-link" href="">Blog</a></li>
+      <li><a class="nav-link" href="">About</a></li>
+      <li><a class="nav-link" href="">Contact</a></li>
+      <!-- Carrito para desktop -->
+      <li class="cart-desktop">
+        <a href="" class="cart-link" aria-label="Shopping cart (0 items)">
+          <i class="bx bx-shopping-bag" aria-hidden="true"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </li>
+    </ul>
+    
+    <!-- Botón cerrar dentro del navbar móvil -->
+    <button class="close-menu" id="close-menu" aria-label="Close menu">
+      <i class="bx bx-x" aria-hidden="true"></i>
+    </button>
+  </nav>
+
+  <!-- Mobile controls -->
+  <div class="mobile-controls">
+    <a href="" class="mobile-cart" aria-label="Shopping cart (0 items)">
+      <i class="bx bx-shopping-bag" aria-hidden="true"></i>
+      <span class="cart-count">0</span>
+    </a>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navbar">
+      <i class="bx bx-menu" aria-hidden="true"></i>
+    </button>
+  </div>
+</header>
+
+  <section class="section-home" id="home" aria-label="Home section with featured collections">
+    <div class="home__content swiper">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <article class="home__slide swiper-slide">
+          <div class="home__description">
+            <p class="home__sub-heading">New Brand Collection</p>
+            <h1 class="home__heading">Awesome Designs</h1>
+            <p class="home__phrase">
+              Transform your wardrobe, transform your life
+            </p>
+            <a href="" class="home__cta" aria-label="Shop new collection">
+              Shop Now
+            </a>
+          </div>
+
+          <div class="home__image">
+            <img src="img/home/home1.png" alt="Woman wearing elegant dress from new collection" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="home__slide swiper-slide">
+          <div class="home__description">
+            <p class="home__sub-heading">Get 50% Off</p>
+            <h1 class="home__heading">Modern Designs</h1>
+            <p class="home__phrase">Test, shine, conquer</p>
+            <a href="" class="home__cta" aria-label="View 50% discount offers">
+              Get Discount
+            </a>
+          </div>
+
+          <div class="home__image">
+            <img src="img/home/home2.png" alt="Modern outfit with stylish accessories" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="home__slide swiper-slide">
+          <div class="home__description">
+            <p class="home__sub-heading">New Women Collection</p>
+            <h1 class="home__heading">Unique Designs</h1>
+            <p class="home__phrase">Discover the power of elegance</p>
+            <a href="" class="home__cta" aria-label="Browse women's collection">
+              Explore Collection
+            </a>
+          </div>
+
+          <div class="home__image">
+            <img src="img/home/home3.png" alt="Woman in unique fashionable outfit" loading="lazy" />
+          </div>
+        </article>
+      </div>
+
+      <!-- Controles Swiper-->
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next" aria-label="Next slide"></div>
+      <div class="swiper-button-prev" aria-label="Previous slide"></div>
+    </div>
+  </section>
+
+  <section class="brands-simple">
+    <div class="simple-container">
+      <!-- Título mínimo -->
+      <div class="simple-header">
+        <h2 class="simple-title">Featured Brands</h2>
+      </div>
+
+      <!-- Hilera de logos -->
+      <div class="brands-row-simple">
+        <!-- Gucci -->
+        <div class="brand-item-simple">
+          <img src="img/brands/gucci.png" alt="Gucci" class="brand-logo-simple" loading="lazy" />
+        </div>
+
+        <!-- Dior -->
+        <div class="brand-item-simple">
+          <img src="img/brands/dior.png" alt="Dior" class="brand-logo-simple" loading="lazy" />
+        </div>
+
+        <!-- Hermès -->
+        <div class="brand-item-simple">
+          <img src="img/brands/hermes.png" alt="Hermès" class="brand-logo-simple" loading="lazy" />
+        </div>
+
+        <!-- Prada -->
+        <div class="brand-item-simple">
+          <img src="img/brands/prada.png" alt="Prada" class="brand-logo-simple" loading="lazy" />
+        </div>
+
+        <!-- Chanel -->
+        <div class="brand-item-simple">
+          <img src="img/brands/channel.png" alt="Chanel" class="brand-logo-simple" loading="lazy" />
+        </div>
+
+        <!-- Versace -->
+        <div class="brand-item-simple">
+          <img src="img/brands/versace.png" alt="Versace" class="brand-logo-simple" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured-collections" aria-label="Featured product collections">
+    <article class="collection-card" data-category="shoes">
+      <div class="collection-content">
+        <p class="collection-subtitle">Step into Style</p>
+        <h2 class="collection-title">Women's Shoes</h2>
+        <p class="collection-description">
+          Discover elegance and comfort in our curated footwear collection.
+        </p>
+        <a href="" class="collection-cta" aria-label="Shop Women's Shoes">
+          <span>Explore Collection</span>
+          <i class="bx bx-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+
+    <article class="collection-card" data-category="jewelry">
+      <div class="collection-content">
+        <p class="collection-subtitle">Timeless Elegance</p>
+        <h2 class="collection-title">Fine Jewelry</h2>
+        <p class="collection-description">
+          Handcrafted pieces designed to make every moment special.
+        </p>
+        <a href="" class="collection-cta" aria-label="Shop Fine Jewelry">
+          <span>Explore Collection</span>
+          <i class="bx bx-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+
+    <article class="collection-card" data-category="handbags">
+      <div class="collection-content">
+        <p class="collection-subtitle">Carry with Confidence</p>
+        <h2 class="collection-title">Luxury Handbags</h2>
+        <p class="collection-description">
+          Iconic designs that blend functionality with high fashion.
+        </p>
+        <a href="" class="collection-cta" aria-label="Shop Luxury Handbags">
+          <span>Explore Collection</span>
+          <i class="bx bx-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+  </section>
+
+<section class="featured-products" aria-labelledby="featured-products-title">
+  <header class="section-header">
+    <h2 id="featured-products-title" class="section-title">Featured Products</h2>
+    <p class="section-subtitle">
+      Summer 2024 Collection · Exclusive Design
+    </p>
+
+    <!-- Category filters -->
+    <nav class="category-filters" aria-label="Category filters">
+      <button class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-category="women" aria-pressed="false">Women</button>
+      <button class="filter-btn" data-category="men" aria-pressed="false">Men</button>
+      <button class="filter-btn" data-category="kids" aria-pressed="false">Kids</button>
+      <button class="filter-btn" data-category="accessories" aria-pressed="false">Accessories</button>
+    </nav>
+  </header>
+
+ <!-- Cart counter -->
+<aside class="cart-summary" aria-label="Cart summary">
+  <div class="cart-info">
+    <div class="cart-details-group">
+      <i class="bx bx-cart" aria-hidden="true"></i>
+      <span class="cart-count" aria-live="polite">0</span>
+      <span class="currency-symbol">$</span>
+      <span class="cart-total" aria-live="polite">0.00</span>
+    </div>
+    <button class="view-cart-btn" aria-label="View cart contents">
+      View cart
+    </button>
+  </div>
+</aside>
+
+  <!-- Products grid -->
+  <div class="products-grid" role="list" aria-label="Products list">
+
+    <!-- PRODUCT 1 -->
+    <article class="product-card" data-category="women" data-id="1" role="listitem">
+      <div class="product-badge hot" aria-label="Popular product">🔥 Hot</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop"
+          alt="Colorful floral print summer dress" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Women · Dresses</span>
+        <h3 class="product-title">Red Summer Dress</h3>
+        <div class="product-rating" aria-label="Rating: 4.5 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+          </div>
+          <span class="rating-count">(128 reviews)</span>
+        </div>
+        <p class="product-description">
+          Summer-ready red dress. Made from lightweight, comfortable fabric.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$49.99</p>
+            <del class="product-old-price">$69.99</del>
+            <span class="product-discount">-29%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="1">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="1">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 2 -->
+    <article class="product-card" data-category="men" data-id="2" role="listitem">
+      <div class="product-badge new" aria-label="New product">New</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop"
+          alt="White organic cotton basic t-shirt" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Men · T-shirts</span>
+        <h3 class="product-title">Premium White T-shirt</h3>
+        <div class="product-rating" aria-label="Rating: 4 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bx-star"></i>
+          </div>
+          <span class="rating-count">(86 reviews)</span>
+        </div>
+        <p class="product-description">
+          100% organic cotton, modern cut. Perfect for everyday wear.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$29.99</p>
+            <del class="product-old-price">$39.99</del>
+            <span class="product-discount">-25%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="2">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="2">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 3 -->
+    <article class="product-card" data-category="women" data-id="3" role="listitem">
+      <div class="product-badge sale" aria-label="Product on sale">Deal</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=500&fit=crop"
+          alt="Minimalist leather backpack" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Women · Jewelry</span>
+        <h3 class="product-title">Luxury Watch & Gold Bracelets</h3>
+        <div class="product-rating" aria-label="Rating: 5 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <span class="rating-count">(214 reviews)</span>
+        </div>
+        <p class="product-description">
+          Complete your look with this elegant bracelet and watch set.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$45.50</p>
+            <del class="product-old-price">$65.00</del>
+            <span class="product-discount">-30%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="3">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="3">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 4 -->
+    <article class="product-card" data-category="men" data-id="4" role="listitem">
+      <div class="product-badge limited" aria-label="Limited edition">Limited</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=400&h=500&fit=crop"
+          alt="Black genuine leather jacket" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Men · Jackets</span>
+        <h3 class="product-title">Premium Leather Jacket</h3>
+        <div class="product-rating" aria-label="Rating: 4.5 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+          </div>
+          <span class="rating-count">(92 reviews)</span>
+        </div>
+        <p class="product-description">
+          100% genuine leather, modern fit. Perfect for everyday comfort.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$189.99</p>
+            <del class="product-old-price">$249.99</del>
+            <span class="product-discount">-24%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="4">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="4">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 5 -->
+    <article class="product-card" data-category="kids" data-id="5" role="listitem">
+      <div class="product-badge new" aria-label="New product">New</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1519237200832-8c2d7cd1f1d8?w=400&h=500&fit=crop"
+          alt="Blue kids clothing set with fun print" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Kids · Set</span>
+        <h3 class="product-title">Kids Clothing Set</h3>
+        <div class="product-rating" aria-label="Rating: 4 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bx-star"></i>
+          </div>
+          <span class="rating-count">(67 reviews)</span>
+        </div>
+        <p class="product-description">
+          Soft and comfortable, fun design. Perfect for little ones.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$34.99</p>
+            <span class="product-discount kids">Kids</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="5">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="5">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 6 -->
+    <article class="product-card" data-category="accessories" data-id="6" role="listitem">
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=500&fit=crop"
+          alt="Beige synthetic leather handbag" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Accessories · Handbags</span>
+        <h3 class="product-title">Elegant Handbag</h3>
+        <div class="product-rating" aria-label="Rating: 5 stars out of 5">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bxs-star"></i>
+          </div>
+          <span class="rating-count">(189 reviews)</span>
+        </div>
+        <p class="product-description">
+          Synthetic leather, multiple compartments. Practical and elegant.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$59.99</p>
+            <del class="product-old-price">$79.99</del>
+            <span class="product-discount">-25%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="6">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="6">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 7 -->
+    <article class="product-card" data-category="women" data-id="7" role="listitem">
+      <div class="product-badge sale" aria-label="Product on sale">Sale</div>
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop"
+          alt="Elegant black high-heel shoes" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Women · Shoes</span>
+        <h3 class="product-title">Elegant Heels</h3>
+        <div class="product-rating" aria-label="Rating: 4.5 out of 5 stars">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star-half"></i><i class="bx bx-star"></i>
+          </div>
+          <span class="rating-count">(143 reviews)</span>
+        </div>
+        <p class="product-description">
+          Medium heel, guaranteed comfort. Ideal for special occasions.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$79.99</p>
+            <del class="product-old-price">$119.99</del>
+            <span class="product-discount">-33%</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="7">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="7">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUCT 8 -->
+    <article class="product-card" data-category="women" data-id="8" role="listitem">
+      <div class="product-image-container">
+        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=500&fit=crop"
+          alt="Beige straight-leg trousers" class="product-image" width="400" height="500" loading="lazy" />
+      </div>
+      <div class="product-content">
+        <span class="product-category">Women · Pants</span>
+        <h3 class="product-title">Straight-Leg Trousers</h3>
+        <div class="product-rating" aria-label="Rating: 4 out of 5 stars">
+          <div class="stars" aria-hidden="true">
+            <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i
+              class="bx bxs-star"></i><i class="bx bx-star"></i>
+          </div>
+          <span class="rating-count">(78 reviews)</span>
+        </div>
+        <p class="product-description">
+          Breathable fabric, elegant straight cut. Versatile for any occasion.
+        </p>
+        <div class="product-footer">
+          <div class="product-pricing">
+            <p class="product-price">$42.99</p>
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-add-cart" data-id="8">
+              <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+            </button>
+            <button class="btn-wishlist" data-id="8">
+              <i class="bx bx-heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+  <section class="editorial-banner" role="banner" aria-label="Catálogo editorial de moda Daily Styles">
+    <div class="editorial-container">
+      <!-- Lado izquierdo -->
+      <div class="editorial-text">
+        <div class="text-content">
+         
+          <div class="header-decoration">
+            <span class="decoration-line"></span>
+            <span class="decoration-text">Exclusive Collection</span>
+            <span class="decoration-line"></span>
+          </div>
+
+          <!-- Título principal -->
+          <h1 class="editorial-title">
+            <span class="title-word">Daily</span>
+            <span class="title-word">Styles</span>
+            <span class="title-sub">by Caramel</span>
+          </h1>
+
+          <!-- Cita inspiradora -->
+          <div class="editorial-quote">
+            <blockquote>
+              "Where fashion meets comfort in your everyday life"
+            </blockquote>
+            <div class="quote-author">
+              <div class="author-line"></div>
+              <span>— Our Philosophy</span>
+            </div>
+          </div>
+
+          <!-- Descripción -->
+          <div class="editorial-description">
+            <p>
+              Immerse yourself in our curated collection where each piece
+              tells a story. From morning essentials to evening elegance,
+              discover fashion that adapts to your rhythm.
+            </p>
+          </div>
+
+          <!-- Estadísticas -->
+          <div class="editorial-stats">
+            <div class="stat-item">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Curated Pieces</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Premium Quality</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <div class="stat-number">∞</div>
+              <div class="stat-label">Style Possibilities</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Acciones -->
+        <div class="editorial-actions">
+          <a href="" class="editorial-button">
+            <span class="button-label">Explore Collection</span>
+            <div class="button-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+          </a>
+
+          <div class="action-links">
+            <a href="" class="action-link">
+              <span>View Lookbook</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </a>
+            <a href="" class="action-link">
+              <span>Style Guide</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lado derecho - Visual -->
+      <div class="editorial-visual">
+        <div class="visual-container">
+          <!-- Imagen principal -->
+          <div class="main-image">
+            <img src="img/banner/bannerPro.png"
+              alt="Elegant model showcasing premium clothing collection - Daily Styles by Cara" loading="eager"
+              width="800" height="1000" />
+            <div class="image-overlay"></div>
+          </div>
+
+          <!-- Pie de foto -->
+          <div class="image-caption">
+            <div class="caption-line"></div>
+            <div class="caption-text">
+              <span>Spring/Summer Collection 2024</span>
+              <span>Photography by Studio Photograph</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer del banner -->
+      <div class="editorial-footer">
+        <div class="footer-content">
+          <div class="season-tag">SS24 Collection Now Available</div>
+          <div class="footer-cta">
+            <a href="" class="footer-link">
+              Shop the Edit
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="featured-products" aria-label="New arrivals products">
+    <header class="section-header">
+        <h2 class="section-title">New Arrivals</h2>
+        <p class="section-subtitle">
+            Just landed! Discover our freshest picks and latest additions.
+        </p>
+    </header>
+
+    <!-- Grid de Productos -->
+    <div class="products-grid">
+        <!-- PRODUCTO 1 -->
+        <article class="product-card" data-category="new" data-id="7">
+            <div class="product-badge new" aria-label="New product">New</div>
+            <div class="product-image-container">
+                <img
+                    src="https://images.unsplash.com/photo-1505022610485-0249ba5b3675?w=400&h=500&fit=crop"
+                    alt="Modern running shoes with neon accents"
+                    class="product-image"
+                    width="400"
+                    height="500"
+                    loading="lazy"
+                />
+                <button class="quick-view-btn" data-id="7" aria-label="Quick view of running shoes">
+                    <i class="bx bx-search-alt"></i> Quick view
+                </button>
+            </div>
+            <div class="product-content">
+                <span class="product-category">Sneakers · Running</span>
+                <h3 class="product-title">Nexus Runner Pro</h3>
+                <div class="product-rating" aria-label="Rating: 4.8 stars out of 5">
+                    <div class="stars" aria-hidden="true">
+                        <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star-half"></i>
+                    </div>
+                    <span class="rating-count">(42 reviews)</span>
+                </div>
+                <p class="product-description">
+                    High-performance running shoes with responsive cushioning and a lightweight, breathable knit upper.
+                </p>
+                <div class="product-footer">
+                    <div class="product-pricing">
+                        <p class="product-price">$129.99</p>
+                        <span class="product-tag">Just In</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="7">
+                            <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+                        </button>
+                        <button class="btn-wishlist" data-id="7">
+                            <i class="bx bx-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- PRODUCTO 2 -->
+        <article class="product-card" data-category="new" data-id="8">
+            <div class="product-badge new" aria-label="New product">New</div>
+            <div class="product-image-container">
+                <img
+                    src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop"
+                    alt="Lightweight puffer jacket in pastel blue"
+                    class="product-image"
+                    width="400"
+                    height="500"
+                    loading="lazy"
+                />
+                <button class="quick-view-btn" data-id="8" aria-label="Quick view of puffer jacket">
+                    <i class="bx bx-search-alt"></i> Quick view
+                </button>
+            </div>
+            <div class="product-content">
+                <span class="product-category">Outerwear · Jackets</span>
+                <h3 class="product-title">Skyline Puffer</h3>
+                <div class="product-rating" aria-label="Rating: 5 stars out of 5">
+                    <div class="stars" aria-hidden="true">
+                        <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i>
+                    </div>
+                    <span class="rating-count">(18 reviews)</span>
+                </div>
+                <p class="product-description">
+                    Compact and warm quilted jacket, perfect for transitional weather. Packable into its own pocket.
+                </p>
+                <div class="product-footer">
+                    <div class="product-pricing">
+                        <p class="product-price">$89.50</p>
+                        <del class="product-old-price">$110.00</del>
+                        <span class="product-discount">-19%</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="8">
+                            <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+                        </button>
+                        <button class="btn-wishlist" data-id="8">
+                            <i class="bx bx-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- PRODUCTO 3 -->
+        <article class="product-card" data-category="new" data-id="9">
+            <div class="product-badge new" aria-label="New product">New</div>
+            <div class="product-image-container">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=500&fit=crop"
+                    alt="Minimalist leather backpack in black"
+                    class="product-image"
+                    width="400"
+                    height="500"
+                    loading="lazy"
+                />
+                <button class="quick-view-btn" data-id="9" aria-label="Quick view of leather backpack">
+                    <i class="bx bx-search-alt"></i> Quick view
+                </button>
+            </div>
+            <div class="product-content">
+                <span class="product-category">Bags · Backpacks</span>
+                <h3 class="product-title">Urban Voyager Pack</h3>
+                <div class="product-rating" aria-label="Rating: 4.5 stars out of 5">
+                    <div class="stars" aria-hidden="true">
+                        <i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bxs-star"></i><i class="bx bx-star"></i>
+                    </div>
+                    <span class="rating-count">(31 reviews)</span>
+                </div>
+                <p class="product-description">
+                    Sleek, water-resistant leather backpack with a dedicated laptop sleeve and smart organization pockets.
+                </p>
+                <div class="product-footer">
+                    <div class="product-pricing">
+                        <p class="product-price">$159.99</p>
+                        <span class="product-tag">Popular</span>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-cart" data-id="9">
+                            <i class="bx bx-cart-alt"></i> <span class="btn-text">Add to cart</span>
+                        </button>
+                        <button class="btn-wishlist" data-id="9">
+                            <i class="bx bx-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="dual-banners" role="complementary" aria-label="Featured promotions">
+    <!-- Banner 1 - Special Offers -->
+    <article class="promo-banner promo-offers" role="article" aria-labelledby="crazy-deals-heading">
+      <div class="promo-overlay"></div>
+
+      <div class="promo-content">
+        <div class="promo-header">
+          <div class="promo-badge">Limited Time</div>
+          <h4 class="promo-subtitle" id="crazy-deals-heading">Crazy Deals</h4>
+          <div class="promo-divider"></div>
+        </div>
+
+        <div class="promo-body">
+          <h2 class="promo-title">Up to 70% Off Premium Collection</h2>
+
+          <div class="promo-features">
+            <div class="feature">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Exclusive for subscribers</span>
+            </div>
+            <div class="feature">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 12V8H4V12M20 12L18 14M20 12L18 10M4 12L6 14M4 12L6 10M12 20V14" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Free shipping included</span>
+            </div>
+          </div>
+
+          <p class="promo-description">
+            Early access to our best offers. Join our community and be the
+            first to shop premium items at unbeatable prices.
+          </p>
+
+          <div class="promo-cta">
+            <button class="promo-button" aria-label="Shop now for Crazy Deals">
+              <span class="button-text">Shop Now</span>
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="timer" role="timer" aria-label="Time remaining for this offer">
+              <div class="timer-item">
+                <span class="timer-value">02</span>
+                <span class="timer-label">Days</span>
+              </div>
+              <div class="timer-separator">:</div>
+              <div class="timer-item">
+                <span class="timer-value">12</span>
+                <span class="timer-label">Hours</span>
+              </div>
+              <div class="timer-separator">:</div>
+              <div class="timer-item">
+                <span class="timer-value">45</span>
+                <span class="timer-label">Min</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="promo-footer">
+          <span class="footer-text">Limited stock available</span>
+        </div>
+      </div>
+
+      <div class="promo-image" aria-hidden="true"></div>
+    </article>
+
+    <!-- Banner 2 - Summer Collection -->
+    <article class="promo-banner promo-summer" role="article" aria-labelledby="summer-collection-heading">
+      <div class="promo-overlay"></div>
+
+      <div class="promo-content">
+        <div class="promo-header">
+          <div class="promo-badge">New Arrival</div>
+          <h4 class="promo-subtitle" id="summer-collection-heading">
+            Spring/Summer 2024
+          </h4>
+          <div class="promo-divider"></div>
+        </div>
+
+        <div class="promo-body">
+          <h2 class="promo-title">Embrace the Summer Vibes</h2>
+
+          <div class="collection-tags">
+            <span class="tag">Beachwear</span>
+            <span class="tag">Linen</span>
+            <span class="tag">Light Colors</span>
+            <span class="tag">Eco-friendly</span>
+          </div>
+
+          <p class="promo-description">
+            Discover our curated collection designed for sunny days. Light
+            fabrics, vibrant colors, and sustainable materials for your
+            perfect summer.
+          </p>
+
+          <div class="promo-cta">
+            <button class="promo-button summer-btn" aria-label="Shop now for Spring/Summer clothes">
+              <span class="button-text">Explore Collection</span>
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <a href="" class="lookbook-link" aria-label="View summer lookbook">
+              <svg class="lookbook-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              View Lookbook
+            </a>
+          </div>
+        </div>
+
+        <div class="promo-footer">
+          <span class="footer-text">Sustainable & ethically made</span>
+        </div>
+      </div>
+
+      <div class="promo-image" aria-hidden="true"></div>
+    </article>
+  </section>
+
+<section class="testimonials-section" aria-labelledby="testimonials-title">
+  <div class="testimonial-title">
+    <h2 id="testimonials-title">Testimonials</h2>
+    <p>What our clients say</p>
+  </div>
+
+  <div class="swiper-container">
+    <div class="swiper-wrapper">
+      <!-- Testimonial Slide 1 -->
+      <div class="swiper-slide">
+        <article class="testimonial-box" aria-labelledby="testimonial1">
+          <img src="img/people/face1.jpg" alt="Portrait of Jane Smith" class="user-img" />
+          <div class="testimonial-content">
+            <div class="rating" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4 id="testimonial1">Jane Smith</h4>
+            <p>"Absolutely love the new outfit! It fits perfectly and makes me feel so confident."</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonial Slide 2 -->
+      <div class="swiper-slide">
+        <article class="testimonial-box" aria-labelledby="testimonial2">
+          <img src="img/people/face2.jpeg" alt="Portrait of Sam Walker" class="user-img" />
+          <div class="testimonial-content">
+            <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4 id="testimonial2">Sam Walker</h4>
+            <p>"This is by far the best clothing purchase I've ever made. I get compliments everywhere!"</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonial Slide 3 -->
+      <div class="swiper-slide">
+        <article class="testimonial-box" aria-labelledby="testimonial3">
+          <img src="img/people/face3.jpg" alt="Portrait of Sara Simons" class="user-img" />
+          <div class="testimonial-content">
+            <div class="rating" aria-label="3 out of 5 stars">★★★☆☆</div>
+            <h4 id="testimonial3">Sara Simons</h4>
+            <p>"Great design, but I had some minor fitting issues. Overall, a decent purchase."</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonial Slide 4 -->
+      <div class="swiper-slide">
+        <article class="testimonial-box" aria-labelledby="testimonial4">
+          <img src="img/people/face4.jpg" alt="Portrait of Emily White" class="user-img" />
+          <div class="testimonial-content">
+            <div class="rating" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4 id="testimonial4">Emily White</h4>
+            <p>"I adore how this outfit looks and feels! Perfect for any occasion. Highly recommend."</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonial Slide 5 -->
+      <div class="swiper-slide">
+        <article class="testimonial-box" aria-labelledby="testimonial5">
+          <img src="img/people/face5.jpg" alt="Portrait of Jessica Green" class="user-img" />
+          <div class="testimonial-content">
+            <div class="rating" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4 id="testimonial5">Jessica Green</h4>
+            <p>"Excellent quality and fantastic customer service. I'll definitely be back for more!"</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="newsletter" role="region" aria-labelledby="newsletter-heading">
+    <div class="newsletter-banner">
+      <div class="newsletter-content">
+        <!-- Texto promocional -->
+        <div class="newsletter-text">
+          <div class="offer-badge" aria-hidden="true">Special Offer</div>
+          <h2 id="newsletter-heading">Join Our Fashion Community</h2>
+          <p class="newsletter-description">
+            Subscribe to our newsletter and receive an exclusive
+            <strong class="highlight">$25 coupon</strong> for your next
+            purchase. Plus, get early access to
+            <strong class="highlight">special offers</strong>, new arrivals,
+            and style tips delivered to your inbox.
+          </p>
+
+          <div class="newsletter-benefits">
+            <div class="benefit">
+              <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Exclusive $25 coupon</span>
+            </div>
+            <div class="benefit">
+              <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 12V8H4V12M20 12L18 14M20 12L18 10M4 12L6 14M4 12L6 10M12 20V14" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Early access to sales</span>
+            </div>
+            <div class="benefit">
+              <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 12H18L15 21L9 3L6 12H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span>Weekly style inspiration</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="newsletter-form-container">
+          <form class="newsletter-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label for="email-newsletter" class="visually-hidden">Email address</label>
+              <div class="input-wrapper">
+                <svg class="email-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                <input id="email-newsletter" type="email" name="email" placeholder="your.email@example.com" required
+                  aria-required="true" aria-describedby="email-hint" />
+                <div class="input-focus-border"></div>
+              </div>
+              <p id="email-hint" class="input-hint">
+                We'll never share your email. Unsubscribe anytime.
+              </p>
+            </div>
+
+            <button type="submit" class="submit-button">
+              <span class="button-text">Get My $25 Coupon</span>
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="privacy-note">
+            <svg class="shield-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Your data is 100% secure. We respect your privacy.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Logo y contacto -->
+      <div class="footer-col">
+        <a href="/" class="footer-logo" aria-label="Caramel - Return to homepage">
+          Caramel<span class="logo-dot">.</span>
+        </a>
+        <div class="contact-info">
+          <h4>Contact</h4>
+          <p>
+            <strong>Address:</strong> 532 Any Road, Any Street 54, Any 
+            City
+          </p>
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+18001234567" class="phone-link">+1 740 272 7810</a>
+          </p>
+          <p><strong>Hours:</strong> 10:00 am - 8:00, Mon - Sat</p>
+
+          <div class="social-section">
+            <h4>Follow us</h4>
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook" class="social-icon">
+                <i class="bx bxl-facebook"></i>
+              </a>
+              <a href="#" aria-label="Instagram" class="social-icon">
+                <i class="bx bxl-instagram"></i>
+              </a>
+              <a href="#" aria-label="Pinterest" class="social-icon">
+                <i class="bx bxl-pinterest-alt"></i>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-icon">
+                <i class="bx bxl-tiktok"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About links -->
+      <div class="footer-col">
+        <h4>About</h4>
+        <nav class="footer-links">
+          <a href="">About us</a>
+          <a href="">Delivery Information</a>
+          <a href="">Privacy Policy</a>
+          <a href="">Terms & Conditions</a>
+          <a href="">Contact Us</a>
+        </nav>
+      </div>
+
+      <!-- My Account links -->
+      <div class="footer-col">
+        <h4>My Account</h4>
+        <nav class="footer-links">
+          <a href="">Sign In</a>
+          <a href="">View Cart</a>
+          <a href="">My Wishlist</a>
+          <a href="">Track My Order</a>
+          <a href="">Help</a>
+        </nav>
+      </div>
+
+      <!-- App y pagos -->
+      <div class="footer-col">
+        <div class="app-section">
+          <h4>Install App</h4>
+          <p>From App Store or Google Play</p>
+          <div class="app-badges">
+            <img src="img/pay/app.jpg" alt="Download on the App Store" loading="lazy" />
+            <img src="img/pay/play.jpg" alt="Get it on Google Play" loading="lazy" />
+          </div>
+          <p class="payment-text">Secured Payment Gateways</p>
+          <img src="img/pay/pay.png" alt="Supported payment methods" loading="lazy" class="payment-methods" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <div class="copyright">
+        <p>
+          &copy; <span id="current-year">2024</span> Caramel. All rights
+          reserved.
+        </p>
+        <div class="legal-links">
+          <a href="">Privacy</a> • <a href="">Terms</a> •
+          <a href="">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <!-- Cart Notification -->
+  <div class="cart-notification" id="cartNotification" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="notification-content">
+      <i class="bx bx-check-circle" aria-hidden="true"></i>
+      <span>Product added to cart</span>
+    </div>
+  </div>
+
+  <script src="bannerfeatures.js"></script>
+  <script src="swiper-product.js"></script>
+  <script src="dual-banners.js"></script>
+  <script src="modal.js" defer type="module"></script>
+  <script src="homeSwiper.js"></script>
+  <script src="newsletter.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/f2d762dd6e.js" crossorigin="anonymous"></script>
+  <script src="minimal.js"></script>
+  <script src="swiper-testimonials.js"></script>
+  <script src="navbar-responsive.js"></script>
+</body>
+
+</html>
